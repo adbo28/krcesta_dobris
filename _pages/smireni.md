@@ -10,7 +10,7 @@ header_text: "Smíření a odpuštění"
 
 <img src="{{ "/assets/img/socha_smireni.jpg" | relative_url }}" alt="Kamenná socha Smíření/Odpuštění s vytesaným nápisem na okraji lesa" width="366" style="max-width: 100%; height: auto;">
 
-Za posledním zastavení křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
+Za posledním zastavením křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
 
 Stojí na hranici lesa a pole, přírody a města, světla a tmy. Lze ji vnímat v dialogu s křížovou cestou, nebo jako samostatné umělecké dílo.
 
@@ -32,7 +32,7 @@ Autorem sochy, stejně jako křížové cesty, je [Miroslav Beščec]({{ '/autor
 
 Místo na kraji lesa nabízí ticho k zastavení. Prochází tudy i Svatojakubská cesta, poutní stezka vedoucí ke hrobu sv. Jakuba ve španělském Santiagu de Compostela.
 
-Kamenná zastavení kříživé cesty lemují lesní cestu dlouhou asi 1,2 km. Celý okruh z parkoviště na okraji Dobříše měří asi 3,5 km. Polohu najdete na [mapě]({{ '/mapa' | relative_url }}).
+Kamenná zastavení křížové cesty lemují lesní cestu dlouhou asi 1,2 km. Celý okruh z parkoviště na okraji Dobříše měří asi 3,5 km. Polohu najdete na [mapě]({{ '/mapa' | relative_url }}).
 
 ### Jak socha vznikala
 
