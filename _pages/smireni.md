@@ -6,6 +6,69 @@ header_feature_image: "assets/img/ilustracni_3.jpg"
 header_text: "Smíření a odpuštění"
 ---
 
+### Socha Smíření/Odpuštění
+
+<img src="{{ "/assets/img/socha_smireni.jpg" | relative_url }}" alt="Kamenná socha Smíření/Odpuštění s vytesaným nápisem na okraji lesa" width="366" style="max-width: 100%; height: auto;">
+
+U posledního zastavení křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
+
+Stojí na hranici lesa a pole, přírody a města, světla a tmy. Lze ji vnímat v dialogu s křížovou cestou, nebo jako samostatné umělecké dílo.
+
+Sbírka na sochu pokračuje, [přispět můžete zde](#sbirka).
+
+### Slovo autora
+
+Autorem sochy, stejně jako křížové cesty, je [Miroslav Beščec]({{ '/autor' | relative_url }}). O svém díle říká:
+
+> Socha připomíná stylizované gotické okno. Jako bychom se dívali z temného lesa skrz průhled do nekonečna. To připomíná i horní část plastiky, kde je symbol alfa a omega, začátek a konec a nová perspektiva v nekonečnu.
+>
+> Přichází nová naděje do našich zmatků, která má ale jednu podmínku. Je to odpuštění a následné smíření. Smíření osvobozuje, dává radost a perspektivu. I když je to jedno z nejtěžších lidských rozhodnutí.
+>
+> Ramena dolní části plastiky se opírají o sebe. Jakoby tím dva lidé získali novou stabilitu.
+
+<img src="{{ "/assets/img/socha_detail.jpg" | relative_url }}" alt="Detail horní části sochy se symbolem alfa a omega" width="262" style="max-width: 100%; height: auto;">
+
+### Místo
+
+Místo je oblíbené a navštěvované, přesto nabízí ticho k zastavení. Prochází tudy i Svatojakubská cesta, poutní stezka vedoucí ke hrobu sv. Jakuba ve španělském Santiagu de Compostela.
+
+Kamenná zastavení lemují nenáročnou lesní cestu dlouhou asi 1,2 km. Celý okruh z parkoviště na okraji Dobříše měří asi 3,5 km. Polohu najdete na [mapě]({{ '/mapa' | relative_url }}).
+
+### Jak socha vznikala
+
+- [Video o vzniku sochy](https://www.youtube.com/watch?v=6uNIP4CrvAU)
+- [Klip k písni Veronika](https://www.youtube.com/watch?v=NU2Dsw1f_M4)
+
+<img src="{{ "/assets/img/portal.png" | relative_url }}" alt="Technický výkres sochy s rozměry" width="241" style="max-width: 100%; height: auto;">
+
+### Slavnostní odhalení
+
+<img src="{{ "/assets/img/socha_odhaleni.jpg" | relative_url }}" alt="Lidé shromáždění kolem sochy při slavnostním odhalení" width="565" style="max-width: 100%; height: auto;">
+
+V neděli 25. října 2026 se u nové sochy sešla dobříšská farnost se zástupci města a dalšími sousedy. Zazněl při tom i text podle Jürgena Wertha, který citoval Angelo J. Scarano:
+
+> Smíření a odpuštění je jako oslava po dlouhém zármutku, oheň v noci, otevřená brána v hradbě.
+
+### Podpořte sochu Smíření/Odpuštění {#sbirka}
+
+Socha už stojí, sbírka na ni ale pokračuje. Přispět můžete i Vy, třeba pomocí QR kódu:
+
+<img src="{{ "/assets/img/qr.png" | relative_url }}" alt="QR kód pro platbu daru na sochu Smíření/Odpuštění" width="298" style="max-width: 100%; height: auto;">
+
+Dar na transparentní účet města Dobříš: 030031-0521732389/0800
+
+Na všechny dary vystavíme potvrzení pro odečet z daní. Napište nám prosím na [smireni.odpusteni@gmail.com](mailto:smireni.odpusteni@gmail.com) své kontaktní údaje, potvrzení Vám zašleme začátkem následujícího kalendářního roku. Děkujeme!
+
+### Poděkování
+
+Dílo vzniklo společným úsilím dobříšské farnosti, města Dobříš, majitelů pozemků z rodin Colloredo-Mannsfeld a Colloredo-Mansfeld a autora Miroslava Beščece. Město Dobříš přispělo velkorysým darem 150 000 Kč. Děkujeme všem dárcům.
+
+Věříme, že dílo v krajině přetrvá staletí a bude promlouvat i ke generacím, které přijdou po nás.
+
+<img src="{{ "/assets/img/les.jpg" | relative_url }}" alt="Lesní cesta u Dobříše" width="300" style="max-width: 100%; height: auto;">
+
+---
+
 ### Co je smíření?
 
 Smíření není zapomenutí. Není to ani popření toho, co se stalo. Je to vědomé rozhodnutí nepřenášet bolest dál – ani do vlastního nitra, ani do vztahů s druhými.
@@ -34,42 +97,3 @@ Na kříži se k Ježíšovi obrátil zločinec: *„Pane, vzpomeň si na mě, a
 Žádné podmínky. Žádné napravení škod. Jen přiznání a prosba.
 
 Odpuštění tohoto druhu není slabost. Je to největší síla, jakou člověk může projevit.
-
----
-
-### Sochařské dílo Smíření/Odpuštění
-
-volné doplnění nově vzniklé venkovní křížové cesty
-
-Chceme v těsné blízkosti posledního zastavení křížové cesty nad Dobříší postavit sochu Smíření a Odpuštění, realizovat tak nápad samotného autora křížové cesty. Socha Smíření/Odpuštění je navržena jako třímetrový kamenný portál a bude umíštěna na hranici lesa a pole, přírody a města, světla a tmy, vnitřního a vnějšího prostoru. Socha záměrně nenese žádné prvoplánové křesťanské symboly. Někteří ji tak mohou vnímat jako samostatný univerzální objekt. A pro jiné může být prodloužením a doplněním blízké kamenné křížové cesty.
-
-Jsme přesvědčeni, že umění do veřejného prostoru patří, protože může inspirovat a obohacovat, přinášet otázky. A jsme přesvědčeni, že témata smíření a odpuštění jsou důležitá, univerzální a přitom dostávají v dnešním světě omezenou pozornost. 
-
-Sám autor Miroslav Beščec k návrhu dodává: 
-> Socha připomíná stylizované gotické okno. Jako bychom se dívali z temného lesa skrz průhled do nekonečna. To připomíná i horní část plastiky, kde je symbol alfa a omega začátek a konec a  nová perspektiva v nekonečnu.
-> Přichází nová naděje do našich zmatků, která má ale jednu podmínku. Je to odpuštění a následné smíření. Smíření osvobozuje, dává radost a perspektivu. I když je to jedno z nejtěžších lidských rozhodnutí.
-> Ramena dolní části plastiky se opírají o sebe. Jakoby tím dva lidé získali novou stabilitu.
-
-<img src="{{ "/assets/img/portal.png" | relative_url }}" alt="QR kód" width="241px" height="400px">
-
-Věříme, že téma smíření/odpuštění je nejen křesťanské, ale i celospolečenské a hluboce osobní. Místo, na kterém žulová plastika vznikne, je obyvateli města oblíbené a navštěvované, zároveň však nabízí prostor ticha k individuálnímu ztišení. Místem prochází i tzv. Svatojakubská cesta - poutní stezka vedoucí ke hrobu sv. Jakuba ve španělském Santiago de Compostela.  
-
-Na vzniku sochy spolupracujeme s městem Dobříš. Jeho vedení tento záměr naší farnosti významně podpořilo a bylo podepsáno memorandum o vzniku. 
-
-Dílo bude realizováno na pozemku, který patří dvěma větvím rodiny Colloredo-Mannsfeld, které s umístěním souhlasily a toto stvrdily svým podpisem memoranda o vzniku. 
-
-Odhadované náklady díla by neměly přesáhnout 600 000 Kč a financování bude zajištěno vícezdrojově - z darů, veřejnou sbírkou, ev. využitím vhodných dotačních příležitostí. Město Dobříš podpořilo toto dílo velkorysým darem 150 000 Kč.
-
-Toto dílo můžete podpořit i Vy. Můžete k tomu využít tento QR kód:
-
-<img src="{{ "/assets/img/qr.png" | relative_url }}" alt="QR kód" width="298px" height="295px">
-
-dar na transparentní účet města Dobříš: 030031-0521732389/0800
-
-Na všechny dary vystavíme potvrzení pro možnost odečtu z daní. Prosíme, na [smireni.odpusteni@gmail.com](mailto:smireni.odpusteni@gmail.com) napište své kontaktní údaje, kam potvrzení začátkem nového kalendářního roku zašleme. Děkujeme!
-
-<img src="{{ "/assets/img/les.jpg" | relative_url }}" alt="QR kód" width="300px" height="400px">
-
-Věříme, že společně tvoříme dílo, které v krajině přetrvá staletí a bude promlouvat i ke generacím, které přijdou po nás. Čím širší bude základna podporujících, tím cennější dílo vznikne. 
-
-
