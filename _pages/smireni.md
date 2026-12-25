@@ -10,7 +10,7 @@ header_text: "Smíření a odpuštění"
 
 <img src="{{ "/assets/img/socha_smireni.jpg" | relative_url }}" alt="Kamenná socha Smíření/Odpuštění s vytesaným nápisem na okraji lesa" width="366" style="max-width: 100%; height: auto;">
 
-U posledního zastavení křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
+Za posledním zastavení křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
 
 Stojí na hranici lesa a pole, přírody a města, světla a tmy. Lze ji vnímat v dialogu s křížovou cestou, nebo jako samostatné umělecké dílo.
 
@@ -30,28 +30,26 @@ Autorem sochy, stejně jako křížové cesty, je [Miroslav Beščec]({{ '/autor
 
 ### Místo
 
-Místo je oblíbené a navštěvované, přesto nabízí ticho k zastavení. Prochází tudy i Svatojakubská cesta, poutní stezka vedoucí ke hrobu sv. Jakuba ve španělském Santiagu de Compostela.
+Místo na kraji lesa nabízí ticho k zastavení. Prochází tudy i Svatojakubská cesta, poutní stezka vedoucí ke hrobu sv. Jakuba ve španělském Santiagu de Compostela.
 
-Kamenná zastavení lemují nenáročnou lesní cestu dlouhou asi 1,2 km. Celý okruh z parkoviště na okraji Dobříše měří asi 3,5 km. Polohu najdete na [mapě]({{ '/mapa' | relative_url }}).
+Kamenná zastavení kříživé cesty lemují lesní cestu dlouhou asi 1,2 km. Celý okruh z parkoviště na okraji Dobříše měří asi 3,5 km. Polohu najdete na [mapě]({{ '/mapa' | relative_url }}).
 
 ### Jak socha vznikala
 
 - [Video o vzniku sochy](https://www.youtube.com/watch?v=6uNIP4CrvAU)
 - [Klip k písni Veronika](https://www.youtube.com/watch?v=NU2Dsw1f_M4)
 
-<img src="{{ "/assets/img/portal.png" | relative_url }}" alt="Technický výkres sochy s rozměry" width="241" style="max-width: 100%; height: auto;">
-
 ### Slavnostní odhalení
 
 <img src="{{ "/assets/img/socha_odhaleni.jpg" | relative_url }}" alt="Lidé shromáždění kolem sochy při slavnostním odhalení" width="565" style="max-width: 100%; height: auto;">
 
-V neděli 25. října 2026 se u nové sochy sešla dobříšská farnost se zástupci města a dalšími sousedy. Zazněl při tom i text podle Jürgena Wertha, který citoval Angelo J. Scarano:
+V neděli 25. října 2026 se u nové sochy sešla dobříšská farnost se zástupci města a dalšími sousedy. Zazněl při tom i text podle Jürgena Wertha, který citoval Angelo Scarano:
 
 > Smíření a odpuštění je jako oslava po dlouhém zármutku, oheň v noci, otevřená brána v hradbě.
 
 ### Podpořte sochu Smíření/Odpuštění {#sbirka}
 
-Socha už stojí, sbírka na ni ale pokračuje. Přispět můžete i Vy, třeba pomocí QR kódu:
+Socha už stojí, sbírka na ni stále pokračuje. Přispět můžete pomocí QR kódu:
 
 <img src="{{ "/assets/img/qr.png" | relative_url }}" alt="QR kód pro platbu daru na sochu Smíření/Odpuštění" width="298" style="max-width: 100%; height: auto;">
 
@@ -62,8 +60,6 @@ Na všechny dary vystavíme potvrzení pro odečet z daní. Napište nám prosí
 ### Poděkování
 
 Dílo vzniklo společným úsilím dobříšské farnosti, města Dobříš, majitelů pozemků z rodin Colloredo-Mannsfeld a Colloredo-Mansfeld a autora Miroslava Beščece. Město Dobříš přispělo velkorysým darem 150 000 Kč. Děkujeme všem dárcům.
-
-Věříme, že dílo v krajině přetrvá staletí a bude promlouvat i ke generacím, které přijdou po nás.
 
 <img src="{{ "/assets/img/les.jpg" | relative_url }}" alt="Lesní cesta u Dobříše" width="300" style="max-width: 100%; height: auto;">
 
