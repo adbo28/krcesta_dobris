@@ -8,11 +8,11 @@ header_text: "Smíření a odpuštění"
 
 ### Socha Smíření/Odpuštění
 
-<img src="{{ "/assets/img/socha_smireni.jpg" | relative_url }}" alt="Kamenná socha Smíření/Odpuštění s vytesaným nápisem na okraji lesa" width="366" style="max-width: 100%; height: auto;">
-
 Za posledním zastavením křížové cesty stojí od října 2026 třímetrová žulová socha ve tvaru brány. Slavnostně byla odhalena v neděli 25. října 2026. Připomíná, že smíření a odpuštění patří do našich srdcí, slov i vztahů.
 
 Stojí na hranici lesa a pole, přírody a města, světla a tmy. Lze ji vnímat v dialogu s křížovou cestou, nebo jako samostatné umělecké dílo.
+
+<img src="{{ "/assets/img/socha_smireni.jpg" | relative_url }}" alt="Kamenná socha Smíření/Odpuštění s vytesaným nápisem na okraji lesa" width="366" style="max-width: 100%; height: auto;">
 
 Sbírka na sochu pokračuje, [přispět můžete zde](#sbirka).
 
